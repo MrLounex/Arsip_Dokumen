@@ -1,0 +1,1 @@
+.envecho .env.*echo !.env.exampleecho *.sqlecho *.sql.gzecho uploads/*echo !uploads/.gitkeepecho *.logecho *.tmpecho *.bakecho .vscode/echo .idea/echo vendor/echo node_modules/
