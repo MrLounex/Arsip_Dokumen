@@ -12,6 +12,11 @@
                 <span>▤</span> Data Dokumen
             </a>
 
+            <a href="laporan.php"
+               class="<?= $activePage === 'laporan' ? 'active' : '' ?>">
+                <span>▣</span> Laporan
+            </a>
+
             <p class="nav-label">MANAJEMEN</p>
 
             <a href="kategori.php"
